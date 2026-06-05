@@ -24,3 +24,5 @@ python -m virtualenv env
 ```
 
 pip install -r requirements.txt
+
+https://www.youtube.com/watch?v=fCBg_x2RzKk&list=PLsjpRo2EZP1IYYPoAC9vk2hw_0djPAQ1-&index=7
